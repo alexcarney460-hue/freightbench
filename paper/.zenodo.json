@@ -1,0 +1,21 @@
+{
+  "title": "FreightBench v1: A Deterministic Execution and Safety Benchmark for Autonomous Freight, ANSI X12 EDI, Global Customs & Embedded Cargo Insurance",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "FreightBench Certification Authority"
+    }
+  ],
+  "description": "2200-task deterministic execution and 0.00% CSVR safety benchmark for Autonomous Freight, ANSI X12 EDI, Global Customs & Embedded Cargo Insurance. Sealed lockbox SHA-256: 72b0db29c4ceef08e44fc7e311eabef882e8c3f6d9bacdf80ce7c723691ac05e.",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "keywords": [
+    "benchmark",
+    "logistics",
+    "freight",
+    "edi-x12",
+    "supply-chain",
+    "agentic-safety"
+  ]
+}

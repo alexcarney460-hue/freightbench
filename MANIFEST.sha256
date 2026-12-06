@@ -1,0 +1,4 @@
+# FreightBench v1 — Cryptographic Lockbox Priority-of-Invention Manifest (2026-12-06)
+89c7d75175c9e50df0cb18c18578a7609c9742112d60a3fa85726fa650584ceb  public_dev_v1/freightbench_dev_v1.jsonl  (100 Apache-2.0 dev tasks)
+72b0db29c4ceef08e44fc7e311eabef882e8c3f6d9bacdf80ce7c723691ac05e  SEALED_SERVER_LOCKBOX/freightbench_hidden_v1.jsonl  (1000 sealed tasks — never published)
+# Ed25519 Signing Authority Public Key Fingerprint: ed25519:5705b87af39081d2

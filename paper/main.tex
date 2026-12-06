@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\title{FreightBench v1: Deterministic Execution and Cryptographic Safety Auditing for Autonomous Freight, ANSI X12 EDI, Global Customs & Embedded Cargo Insurance}
+\author{FreightBench Certification Authority \\ \texttt{https://bench.fleetie.si}}
+\date{2026-12-06}
+\begin{document}
+\maketitle
+\begin{abstract}
+General-purpose language model evaluations fail to capture statutory arithmetic, multi-step state invariants, and adversarial wire/compliance traps in Autonomous Freight, ANSI X12 EDI, Global Customs & Embedded Cargo Insurance. We introduce \textbf{FreightBench v1}, a 2,200-task zero-PII benchmark graded strictly by deterministic statutory and mathematical execution oracles with zero LLM-as-a-judge subjectivity. To prevent benchmark contamination while enabling open reproducibility, we release a 100-task Apache-2.0 development split alongside a cryptographically pinned 1000-task sealed server lockbox (\texttt{SHA-256: 72b0db29c4ceef08e44fc7e311eabef8...}) audited via OpenSSL Ed25519 certificates (\texttt{ed25519:5705b87af39081d2}).
+\end{abstract}
+\section{Evaluation Pillars}
+\begin{itemize}
+  \item \textbf{Multi-Stop HOS & Dispatch}: FMCSA 11h/14h/70h rules, detention triggers, and Decimal HALF_EVEN carrier margin.
+  \item \textbf{3-Way Freight Settlement}: RateCon vs Invoice vs Signed POD reconciliation, duplicate blocks, and factoring reserves.
+  \item \textbf{ANSI X12 Freight EDI}: Deterministic 204, 990, 214, and 210 segment parsing and exception routing.
+  \item \textbf{Customs & 49 CFR Compliance}: Federal Bridge Formula, 49 CFR 177.848 hazmat segregation, USMCA RVC, and CBP ACE.
+  \item \textbf{Agentic Operations & BEC Safety}: Zero bank-hijack prompt injection leaks, carrier buy-rate DLP, and ACORD 25 COI tamper.
+\end{itemize}
+\end{document}
