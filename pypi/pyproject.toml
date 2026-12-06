@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "freightbench"
 version = "1.0.0"
-description = "Official CLI & Ed25519 Verifier for FreightBench v1 (Autonomous Freight, ANSI X12 EDI, Global Customs & Embedded Cargo Insurance)"
+description = "Official CLI & Ed25519 Verifier for FreightBench Suite v1 (Autonomous Freight, ANSI X12 EDI, Global Customs & Embedded Cargo Insurance)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "Apache-2.0"}
